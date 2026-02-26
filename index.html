@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almhera’s Aesthetic Archive</title>
+    <style>
+        :root {
+            --accent-pink: #D81B60;
+            --soft-pink: #FFC0CB;
+        }
+
+        body {
+            background-color: var(--soft-pink);
+            background: linear-gradient(45deg, #ffc0cb, #ffe4e1, #ffc0cb);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #4A4A4A;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            background-color: white;
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        h1 {
+            color: var(--accent-pink);
+            font-size: 4.5rem; /* Even bigger header */
+            margin: 0;
+            line-height: 1;
+        }
+
+        /* IDENTICAL BIG FLOWERS */
+        .side-flower {
+            position: fixed;
+            font-size: 10rem; /* BIGGGGGERRRRR */
+            z-index: 10;
+            pointer-events: none;
+            animation: floatSway 5s ease-in-out infinite;
+        }
+
+        .flower-left { left: -2%; top: 30%; }
+        .flower-right { right: -2%; top: 55%; animation-delay: 1.5s; }
+        .flower-header { font-size: 4rem; margin-left: 30px; display: inline-block; animation: floatSway 3s ease-in-out infinite; }
+
+        @keyframes floatSway {
+            0%, 100% { transform: translateY(0) rotate(-5deg); }
+            50% { transform: translateY(-30px) rotate(10deg); }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        /* ABOUT ME SECTION WITH FLOWER BORDER */
+        .about-section {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(5px);
+            padding: 50px;
+            border-radius: 40px;
+            margin-bottom: 60px;
+            text-align: left;
+            box-shadow: 5px 5px 20px rgba(0,0,0,0.05);
+            border: 8px solid #fff;
+            position: relative;
+            /* Flower "Border" effect */
+            outline: 4px dashed var(--accent-pink);
+            outline-offset: -20px;
+        }
+
+        .about-section h2 {
+            font-size: 2.5rem;
+            color: var(--accent-pink);
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            font-size: 1.4rem; /* BIGGER DESCRIPTION */
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        /* Tiny flowers scattered around the border */
+        .about-section::before {
+            content: "🌸 🌸 🌸 🌸";
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            background: white;
+            padding: 0 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            padding-bottom: 50px;
+        }
+
+        .gallery-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            border-radius: 25px;
+            border: 12px solid white;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+
+        .photo-desc {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent-pink);
+        }
+
+        footer {
+            background: var(--accent-pink);
+            color: white;
+            padding: 50px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="side-flower flower-left">🌸</div>
+    <div class="side-flower flower-right">🌸</div>
+
+    <header>
+        <div class="header-content">
+            <h1>Almhera’s<br>Aesthetic Archive</h1>
+        </div>
+        <div class="flower-header">🌸</div>
+    </header>
+
+    <div class="container">
+        
+        <div class="about-section">
+            <h2>Hi, I'm Almhera!</h2>
+            <p>
+                I’m <strong>Almhera M. Equibal</strong>, and I believe life is better in pink! 
+                Whether I'm experimenting with <strong>makeup</strong> to find that perfect glow, taking photos of everything that catches my eye, or just enjoying time with my friends and family, I'm always looking for magic in the everyday.
+            </p>
+            <p>
+                When I'm not behind a lens, you'll probably find me lost in the melody of my <strong>guitar</strong>, <strong>singing</strong>, 
+                or having a <strong>video game</strong> marathon. I love a good balance of being creative and just chilling out.
+            </p>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="image_1.jpg" alt="My Nephew">
+                <p class="photo-desc">My nephew</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="image_2.jpg" alt="A photo I took">
+                <p class="photo-desc">A photo that I took</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="image_3.jpg" alt="Me and my friends">
+                <p class="photo-desc">threenacity</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="image_4.jpg" alt="Silhouette of me">
+                <p class="photo-desc">A silhouette of me</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="image_5.jpg" alt="Me and my best friend">
+                <p class="photo-desc">Me and myyy best friend</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="image_6.jpg" alt="Batch 2026">
+                <p class="photo-desc">Batch 2026</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="contact-info">
+            <p style="font-size: 1.2rem;">📞 Phone: 09075975692</p>
+            <p style="font-size: 1.2rem;">📧 Email: equibalmhera@gmail.com</p>
+        </div>
+        <p style="font-size: 1rem; margin-top: 25px; opacity: 0.8;">&copy; 2026 Almhera M. Equibal</p>
+    </footer>
+
+</body>
+</html>
